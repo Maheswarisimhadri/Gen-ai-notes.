@@ -1,0 +1,47 @@
+## ?? Generative AI (Gen AI) – Exam Notes
+
+### ?? Definition
+
+* Generative AI is a branch of artificial intelligence that **creates new content** such as text, images, music, and videos. 
+* It produces outputs that resemble **human-created work**.
+
+
+### ?? Difference from Traditional AI
+
+* **Traditional AI** ? analyzes data, makes predictions
+* **Generative AI** ? creates original content
+
+
+### ?? How It Works
+
+* Learns patterns from **large datasets** (books, images, articles) 
+* Understands relationships between data
+* Generates content based on **user input (prompt)**
+
+
+### ?? Applications / Uses
+
+* ?? Education – content creation, learning support
+* ?? Healthcare – research and data analysis
+* ?? Entertainment – art, music, scripts
+* ?? Software Development – coding and debugging 
+
+
+### ?? Advantages
+
+* Saves time and increases efficiency
+* Supports creativity
+* Useful in multiple industries
+
+
+### ?? Limitations
+
+* May generate **incorrect or misleading information** 
+* Lacks true human understanding
+* Ethical concerns: misuse, plagiarism, job impact
+
+
+### ?? Conclusion
+
+* Generative AI is a **powerful and evolving technology**
+* Needs **responsible use and human supervision** 
